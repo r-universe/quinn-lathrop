@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "cacIRT"]
 	path = cacIRT
-	url = https://github.com/cran/cacIRT
+	url = https://github.com/quinn-lathrop/cacirt
